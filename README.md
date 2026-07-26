@@ -1,6 +1,6 @@
 # DocuChat App 📄🤖
 
-[![Google Colab](https://img.shields.io/badge/Google%20Colab-Launch%20Notebook-orange?logo=googlecolab&logoColor=white)](#) 
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-Launch%20Notebook-orange?logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1XFSZpLX7Yuf0EJ09s3BAGHE4mBMzvC6K?usp=sharing) 
 [![LangChain](https://img.shields.io/badge/Framework-LangChain-blue?logo=langchain&logoColor=white)](https://www.langchain.com/)
 [![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-red)](https://www.trychroma.com/)
 [![HuggingFace](https://img.shields.io/badge/Embeddings-HuggingFace-yellow?logo=huggingface&logoColor=white)](https://huggingface.co/)
@@ -13,8 +13,9 @@
 
 ## 🔗 Open in Google Colab
 
-> [!TIP]
-> **Colab Link Placeholder:** Once published, attach your Google Colab shareable link to the **About** section of this repository or click the badge above.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1XFSZpLX7Yuf0EJ09s3BAGHE4mBMzvC6K?usp=sharing)
+
+Click the badge above or use this direct link to launch and execute the notebook in **[Google Colab](https://colab.research.google.com/drive/1XFSZpLX7Yuf0EJ09s3BAGHE4mBMzvC6K?usp=sharing)**.
 
 ---
 
@@ -64,7 +65,7 @@ DocuChat-app/
 To keep your credentials secure, **never hardcode API keys directly in notebooks or code**.
 
 ### In Google Colab (Recommended)
-1. Open the notebook in Google Colab.
+1. Open the notebook in **[Google Colab](https://colab.research.google.com/drive/1XFSZpLX7Yuf0EJ09s3BAGHE4mBMzvC6K?usp=sharing)**.
 2. Click on the **Secrets** icon (🔑) in the left sidebar.
 3. Add a new secret named `GEMINI_API_KEY` and paste your Google AI Studio API key.
 4. Enable **Notebook access** for the secret.
